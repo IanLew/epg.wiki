@@ -1,7 +1,4 @@
-# Epg
-Epg是为电信机顶盒页面开发的javascript插件，主要为了解决交互复杂情况下焦点移动的问题。如果您的页面非常简单，建议手动设置焦点，不建议使用插件。 例如，您的页面只有很少的焦点，只有一些图片。 当然，我建议设计简单，易于交互。 
-
-## 相关介绍
+# 相关介绍
 从[build](https://github.com/IanLew/epg/tree/master/build)目录中将文件[epg.min.js](https://github.com/IanLew/epg/blob/master/build/epg.min.js)拷贝到您的项目中。<br>
 
 在页面上引入:
@@ -39,7 +36,7 @@ new epg.swiper({
 
 [相关demo](https://github.com/IanLew/epg/tree/master/demo)，[sample](https://github.com/IanLew/epg/tree/master/demo/sample)是对`swiper`的使用，[project](https://github.com/IanLew/epg/tree/master/demo/project)是Epg在项目中的使用。
 
-## 修改源码
+# 修改源码
 这仅仅只是我以前项目的一个结果，希望它可以帮到您。个人拥有绝对版权，不是公司性质。如果您认为我的代码不好，或者您想添加自己的代码，您可以不负责地修改。<br>
 
 首先，您需要克隆我的源代码，虽然它看起来像垃圾，但我喜欢它，因为它曾给我解决过麻烦。<br>
@@ -54,7 +51,7 @@ npm install
 grunt
 ```	
 
-## API
+# API
 因为JavaScript没有强力支持私有化的能力，因此程序中的内部方法也可能被访问到，所以，如果您知道它们做什么用，恭喜您可以随便。然而，我不准备在这里介绍它，除了一些关键。<br>
 
 当你开始使用`epg`，首先确定焦点标识class，然后初始化`epg`.
@@ -64,7 +61,7 @@ epg.init({
 });
 ```
 
-### 初始化
+## Epg配置项
 配置项的默认值如下所示：
 ```javascript
 var defaults = {
@@ -126,7 +123,7 @@ epg.cursor.setRim();  // 焦点框设置功能。
 ```
 你可以通过`epg.cursor.pointer`获取当前焦点。
 
-### Swiper对象
+## Swiper对象
 Swiper对象，包括`幻灯片`和`列表移动`两种特效，下面是配置项的默认值：
 ```javascript
 var defaults = {
